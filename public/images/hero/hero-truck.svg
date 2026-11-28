@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="24" fill="#072340"/>
+  <rect width="792" height="492" x="4" y="4" rx="20" stroke="#F89000" stroke-width="2" stroke-opacity="0.4"/>
+  <!-- Decorative Grid -->
+  <path d="M0 100h800M0 200h800M0 300h800M0 400h800M200 0v500M400 0v500M600 0v500" stroke="#1878E8" stroke-opacity="0.1" stroke-width="1"/>
+  <!-- Center Truck Graphic -->
+  <g transform="translate(250, 120)">
+    <rect width="300" height="180" rx="16" fill="#0B2F55" stroke="#1878E8" stroke-width="2"/>
+    <path d="M220 100h-30V60H80c-6.6 0-12 5.4-12 12v70h18c0 13.2 10.8 24 24 24s24-10.8 24-24h60c0 13.2 10.8 24 24 24s24-10.8 24-24h18v-35l-36-47zm-110 70c-6.6 0-12-5.4-12-12s5.4-12 12-12 12 5.4 12 12-5.4 12-12 12zm108 0c-6.6 0-12-5.4-12-12s5.4-12 12-12 12 5.4 12 12-5.4 12-12 12zm-6-70h-36V60h27l21 27v13z" fill="#F89000"/>
+  </g>
+  <text x="400" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">NOMAN 3 TON PICKUP TRUCK</text>
+  <text x="400" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#F89000" text-anchor="middle">STRICT MAXIMUM CAPACITY: 3,000 KG • DUBAI &amp; ALL UAE</text>
+  <text x="400" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#849099" text-anchor="middle">[ REPLACEABLE HERO TRUCK PHOTOGRAPH PLACEHOLDER ]</text>
+</svg>

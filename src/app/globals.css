@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   NOMAN PICKUP & DELIVERY — BRAND DESIGN SYSTEM TOKENS
+   ========================================================================== */
+:root {
+  /* Typography Token */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Official Core Palette */
+  --navy: #072340;
+  --orange: #F89000;
+  --blue: #1878E8;
+  --white: #FFFFFF;
+  --gray: #849099;
+
+  /* Extended Functional Palette */
+  --navy-light: #0B2F55;
+  --navy-dark: #041527;
+  --orange-hover: #DE8000;
+  --orange-light: #FFF4E5;
+  --blue-hover: #1360BA;
+  --blue-light: #EAF2FD;
+  --gray-light: #F4F6F8;
+  --gray-border: #DDE2E5;
+  --gray-dark: #4A555E;
+
+  /* Semantic Design Tokens */
+  --bg-primary: var(--white);
+  --bg-secondary: var(--gray-light);
+  --bg-dark: var(--navy);
+  --bg-card-dark: var(--navy-light);
+
+  --text-primary: var(--navy);
+  --text-secondary: var(--gray-dark);
+  --text-muted: var(--gray);
+  --text-inverse: var(--white);
+
+  --border-subtle: var(--gray-border);
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-orange: rgba(248, 144, 0, 0.4);
+
+  /* Shadows */
+  --shadow-card: 0 4px 20px -2px rgba(7, 35, 64, 0.08);
+  --shadow-elevated: 0 12px 32px -4px rgba(7, 35, 64, 0.14);
+  --shadow-orange: 0 8px 24px -4px rgba(248, 144, 0, 0.35);
+  --shadow-blue: 0 8px 24px -4px rgba(24, 120, 232, 0.30);
+
+  /* Spacing & Layout */
+  --container-max: 80rem; /* 1280px */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+
+  /* Min Touch Target (Mobile Usability standard) */
+  --touch-target-min: 44px;
+}
+
+@layer base {
+  /* Accessible Smooth Scrolling */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Accessible Focus-Visible outlines */
+  :focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 2px;
+  }
+}
+
+/* ==========================================================================
+   REUSABLE UTILITY CLASSES & COMPONENT FOUNDATIONS
+   ========================================================================== */
+@layer components {
+  /* Container Foundations */
+  .container-custom {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  @screen sm {
+    .container-custom {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @screen lg {
+    .container-custom {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+
+  /* Consistent Section Padding */
+  .section-padding {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  @screen sm {
+    .section-padding {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+  }
+
+  @screen lg {
+    .section-padding {
+      padding-top: 6.5rem;
+      padding-bottom: 6.5rem;
+    }
+  }
+
+  /* Standard Card Foundations */
+  .card-base {
+    background-color: var(--white);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-card);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .card-base:hover {
+    box-shadow: var(--shadow-elevated);
+    border-color: rgba(24, 120, 232, 0.3);
+  }
+
+  .card-dark {
+    background-color: var(--navy-light);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border-dark);
+    color: var(--white);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .card-dark:hover {
+    border-color: var(--border-orange);
+    background-color: #0d3864;
+  }
+
+  /* Mobile Touch-Friendly Minimum Target */
+  .touch-target {
+    min-height: var(--touch-target-min);
+    min-width: var(--touch-target-min);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Hide scrollbars for swipe containers */
+@layer utilities {
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}

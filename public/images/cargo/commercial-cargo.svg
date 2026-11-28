@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="20" fill="#072340"/>
+  <rect width="592" height="392" x="4" y="4" rx="16" stroke="#1878E8" stroke-width="2"/>
+  <!-- Pallet & Boxes Icon -->
+  <g transform="translate(250, 90)">
+    <rect width="100" height="100" rx="16" fill="#1878E8" fill-opacity="0.2" stroke="#1878E8" stroke-width="2"/>
+    <path d="M50 30L25 45l25 15 25-15-25-15zM25 55l25 15 25-15M25 65l25 15 25-15" stroke="#F89000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="300" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">COMMERCIAL CARGO TRANSPORT</text>
+  <text x="300" y="270" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F89000" text-anchor="middle">PALLETS • CRATED GOODS • RAW MATERIALS</text>
+  <text x="300" y="300" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#849099" text-anchor="middle">Secure Ratchet Tie-Downs • Maximum 3,000 KG</text>
+  <text x="300" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#1878E8" text-anchor="middle">[ REPLACEABLE CARGO PHOTOGRAPH PLACEHOLDER ]</text>
+</svg>

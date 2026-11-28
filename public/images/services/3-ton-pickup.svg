@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="20" fill="#072340"/>
+  <rect width="592" height="392" x="4" y="4" rx="16" stroke="#F89000" stroke-width="2"/>
+  <rect width="100" height="100" x="250" y="100" rx="20" fill="#F89000"/>
+  <!-- Truck Icon -->
+  <path d="M315 140h-12V125h-45c-2.8 0-5 2.2-5 5v30h7c0 5.5 4.5 10 10 10s10-4.5 10-10h25c0 5.5 4.5 10 10 10s10-4.5 10-10h8v-15l-15-20zm-45 30c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5zm45 0c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5zm-2-30h-15V125h11l9 12v8z" fill="#072340"/>
+  <text x="300" y="245" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">3 TON PICKUP TRUCK</text>
+  <text x="300" y="275" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F89000" text-anchor="middle">MAX FLEET CAPACITY: 3,000 KG • BED: 14 FT x 6.5 FT</text>
+  <text x="300" y="305" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#DDE2E5" text-anchor="middle">Villas • Bulk Pallets • Heavy Goods • Inter-Emirate Transit</text>
+  <text x="300" y="350" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#F89000" text-anchor="middle">[ REPLACEABLE SERVICE IMAGE PLACEHOLDER ]</text>
+</svg>
