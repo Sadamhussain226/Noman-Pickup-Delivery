@@ -25,13 +25,13 @@ export const AboutSection: React.FC = () => {
                 <span>Max 3,000 KG Capacity</span>
               </div>
 
-              {/* Replaceable Cargo / Pickup Image */}
+              {/* Pickup Truck & Cargo Visual */}
               <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-brand-navy-dark border border-white/10 mb-6">
                 <Image
-                  src="/images/cargo/commercial-cargo.svg"
-                  alt="Noman Pickup & Delivery - Commercial Cargo & Goods Transit Dubai"
+                  src="/images/cargo/Image2.jpeg"
+                  alt="Noman Pickup & Delivery - Loaded Pickup Trucks Ready for UAE Goods Transportation"
                   fill
-                  className="object-cover"
+                  className="object-cover object-center scale-[1.03]"
                   sizes="(max-width: 1024px) 100vw, 450px"
                 />
               </div>

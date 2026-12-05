@@ -21,12 +21,27 @@ const ICON_MAP: Record<string, React.ElementType> = {
   Layers,
 };
 
-const SERVICE_IMAGES: Record<string, string> = {
-  'pickup-and-drop': '/images/services/1-ton-pickup.svg',
-  'goods-transportation': '/images/cargo/commercial-cargo.svg',
-  'moving-and-shifting': '/images/moving/apartment-shifting.svg',
-  'business-deliveries': '/images/services/2-ton-pickup.svg',
-  'general-cargo': '/images/cargo/commercial-cargo.svg',
+const SERVICE_IMAGES: Record<string, { src: string; objectPosition: string }> = {
+  'pickup-and-drop': {
+    src: '/images/cargo/Image9.jpeg',
+    objectPosition: 'object-center',
+  },
+  'goods-transportation': {
+    src: '/images/cargo/Image5.jpeg',
+    objectPosition: 'object-[50%_38%]',
+  },
+  'moving-and-shifting': {
+    src: '/images/cargo/Image4.jpeg',
+    objectPosition: 'object-center',
+  },
+  'business-deliveries': {
+    src: '/images/cargo/Image6.jpeg',
+    objectPosition: 'object-[50%_58%]',
+  },
+  'general-cargo': {
+    src: '/images/cargo/Image1.jpeg',
+    objectPosition: 'object-[50%_47%]',
+  },
 };
 
 export interface ServiceCardProps {
@@ -37,7 +52,10 @@ export interface ServiceCardProps {
 export const ServiceCard: React.FC<ServiceCardProps> = ({ service, className }) => {
   const IconComponent = ICON_MAP[service.iconName] || Boxes;
   const whatsappUrl = getWhatsAppAction(service.whatsappTemplateKey);
-  const imageSrc = SERVICE_IMAGES[service.id] || '/images/hero/hero-truck.svg';
+  const imageConfig = SERVICE_IMAGES[service.id] || {
+    src: '/images/cargo/Image9.jpeg',
+    objectPosition: 'object-center',
+  };
 
   return (
     <div
@@ -47,13 +65,16 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service, className }) 
       )}
     >
       <div>
-        {/* Replaceable Service Graphic / Image */}
-        <div className="relative w-full aspect-[16/9] rounded-xl overflow-hidden bg-brand-navy-dark border border-white/10 mb-5">
+        {/* Service Photograph */}
+        <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden bg-brand-navy-dark border border-white/10 mb-5">
           <Image
-            src={imageSrc}
+            src={imageConfig.src}
             alt={`${service.title} - Noman Pickup & Delivery`}
             fill
-            className="object-cover group-hover:scale-105 transition-transform duration-300"
+            className={cn(
+              'object-cover group-hover:scale-105 transition-transform duration-300',
+              imageConfig.objectPosition
+            )}
             sizes="(max-width: 768px) 85vw, (max-width: 1200px) 33vw, 360px"
           />
         </div>

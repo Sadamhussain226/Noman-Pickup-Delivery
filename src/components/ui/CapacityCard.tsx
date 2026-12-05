@@ -15,10 +15,10 @@ export const CapacityCard: React.FC<CapacityCardProps> = ({ tier, className }) =
   const whatsappUrl = getWhatsAppAction(tier.whatsappTemplateKey);
   const telUrl = getTelLink();
 
-  const placeholderImages: Record<string, string> = {
-    '1-ton': '/images/services/1-ton-pickup.svg',
-    '2-ton': '/images/services/2-ton-pickup.svg',
-    '3-ton': '/images/services/3-ton-pickup.svg',
+  const capacityImages: Record<string, string> = {
+    '1-ton': '/images/cargo/1-ton-pickup.jpeg',
+    '2-ton': '/images/cargo/2-ton-pickup.jpeg',
+    '3-ton': '/images/cargo/3-ton-pickup.jpeg',
   };
 
   return (
@@ -38,13 +38,13 @@ export const CapacityCard: React.FC<CapacityCardProps> = ({ tier, className }) =
       )}
 
       <div>
-        {/* Replaceable Pickup Photograph / SVG Visual */}
+        {/* Pickup Vehicle Photograph */}
         <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden bg-brand-gray-light border border-brand-gray-border mb-5">
           <Image
-            src={placeholderImages[tier.id] || '/images/hero/hero-truck.svg'}
+            src={capacityImages[tier.id] || '/images/cargo/3-ton-pickup.jpeg'}
             alt={`${tier.title} - Noman Pickup & Delivery Dubai`}
             fill
-            className="object-cover"
+            className="object-cover object-center"
             sizes="(max-width: 768px) 85vw, (max-width: 1200px) 33vw, 360px"
           />
         </div>

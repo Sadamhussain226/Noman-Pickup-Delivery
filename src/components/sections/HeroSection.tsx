@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { Phone, MessageCircle, ShieldCheck, MapPin, Clock, CalendarCheck } from 'lucide-react';
 import { getTelLink, getWhatsAppAction } from '@/lib/contact';
 
@@ -107,19 +108,16 @@ export const HeroSection: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Hero Truck Graphics Illustration / Replaceable Placeholder */}
-                <div className="relative w-full aspect-[4/3] rounded-2xl bg-brand-navy-dark/90 border border-white/10 flex flex-col items-center justify-center p-6 text-center overflow-hidden my-3 group">
-                  <div className="w-18 h-18 rounded-2xl bg-brand-orange/20 border border-brand-orange/40 flex items-center justify-center text-brand-orange mb-3 group-hover:scale-105 transition-transform duration-300">
-                    <svg className="w-10 h-10 fill-current" viewBox="0 0 24 24">
-                      <path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
-                    </svg>
-                  </div>
-                  <h3 className="text-white font-extrabold text-base sm:text-lg mb-1">
-                    Noman 3 Ton Pickup Truck
-                  </h3>
-                  <p className="text-xs text-white/70 max-w-xs">
-                    Heavy-duty 1T, 2T, and 3T pickup trucks ready for fast dispatch across Dubai and the UAE.
-                  </p>
+                {/* Hero Truck Visual */}
+                <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl bg-brand-navy-dark/90 border border-white/10 overflow-hidden my-3 group">
+                  <Image
+                    src="/images/hero/hero.jpeg"
+                    alt="Noman Pickup & Delivery - 1, 2, and 3 Ton Pickup Truck Fleet in Dubai, UAE"
+                    fill
+                    priority
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 1024px) 100vw, 520px"
+                  />
                 </div>
 
                 {/* Bottom Specifications Bar */}
